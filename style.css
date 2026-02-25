@@ -1,0 +1,22 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+    background: seashell;
+}
+.box{
+    background: whitesmoke;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+#time{
+    font-size: 32px;
+    margin: 15px;
+}
+button{
+    margin: 4px;
+    padding: 8px 12px;
+}
